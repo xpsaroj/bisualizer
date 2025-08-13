@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #343a40; /* Darker background color */
+    color: #f8f9fa; /* Light text color */
+}
