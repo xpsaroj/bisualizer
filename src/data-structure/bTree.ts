@@ -1,6 +1,8 @@
 import type { BTreeType } from '../types/btree';
 import { BTreeNode } from './bTreeNode';
 
+import { insert } from '../algorithms/insert'
+
 export class BTree implements BTreeType {
     root: BTreeNode;
     degree: number;
@@ -14,7 +16,9 @@ export class BTree implements BTreeType {
         this.size = 0;
     }
 
-    insert(key: number): void { }
+    insert(key: number) {
+        return insert(this, key);
+    }
     search(key: number): BTreeNode | null { return null; }
     delete(key: number): void { }
 }
