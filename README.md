@@ -1,6 +1,6 @@
 # Bisualizer
 
-An interactive B-Tree visualizer with animations for insert, delete, and search operations. Watch how B-Tree algorithms traverse the tree structure with visual path highlighting.
+An interactive B-Tree visualizer with insert, delete, and search operations. Watch how B-Tree algorithms traverse the tree structure with visual path highlighting.
 
 ## Images
 
